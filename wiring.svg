@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700" role="img" aria-labelledby="title description">
+  <title id="title">S886 UART bridge — experimental wiring concept</title>
+  <desc id="description">S886 and BLDC controller battery, key and ground pass through. Display TX enters Pro Mini D0, controller TX enters D8, optional bench-only transmit paths D1 and D9 are dashed. A separate regulated five volt supply powers the board. Verify actual UART signal voltage, leave transmit outputs disconnected on a real controller, and use only a motor-disconnected test bench.</desc>
+  <rect width="1000" height="700" fill="#10151c"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#f3f5f7">
+    <text x="40" y="46" font-size="26" font-weight="700">S886 UART bridge</text>
+    <text x="40" y="72" font-size="15" fill="#aebbc9">Experimental wiring concept · 5 V Arduino Pro Mini · 9600 baud</text>
+    <g fill="#171e28" stroke="#8794a5" stroke-width="1.5">
+      <rect x="40" y="106" width="230" height="310" rx="14"/>
+      <rect x="730" y="106" width="230" height="310" rx="14"/>
+      <rect x="335" y="274" width="330" height="212" rx="14" fill="#203d69" stroke="#7199d4"/>
+      <rect x="345" y="530" width="310" height="66" rx="12"/>
+    </g>
+    <g font-size="21" font-weight="700">
+      <text x="155" y="141" text-anchor="middle">S886 display</text>
+      <text x="845" y="141" text-anchor="middle">BLDC controller</text>
+      <text x="500" y="376" text-anchor="middle">Arduino Pro Mini</text>
+    </g>
+    <g font-size="19">
+      <text x="252" y="174" text-anchor="end">VCC</text>
+      <text x="252" y="211" text-anchor="end">KEY</text>
+      <text x="252" y="248" text-anchor="end">GND</text>
+      <text x="252" y="317" text-anchor="end" fill="#ffb856">TX</text>
+      <text x="252" y="363" text-anchor="end" fill="#6fe0b0">RX</text>
+      <text x="748" y="174">VCC</text>
+      <text x="748" y="211">KEY</text>
+      <text x="748" y="248">GND</text>
+      <text x="748" y="317" fill="#ffb856">RX</text>
+      <text x="748" y="363" fill="#6fe0b0">TX</text>
+      <text x="350" y="317">D0</text>
+      <text x="350" y="363">D1</text>
+      <text x="650" y="317" text-anchor="end">D9</text>
+      <text x="650" y="363" text-anchor="end">D8</text>
+      <text x="500" y="401" font-size="16" text-anchor="middle" fill="#c6d9f9">ATmega328P · 5 V / 16 MHz</text>
+      <text x="399" y="474" text-anchor="middle" font-size="16">VCC</text>
+      <text x="600" y="474" text-anchor="middle" font-size="16">GND</text>
+    </g>
+    <g fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M270 168 H730" stroke="#f16067"/>
+      <path d="M270 205 H730" stroke="#6b91ff"/>
+      <path d="M270 242 H730 M500 242 V274" stroke="#abb8c6"/>
+      <path d="M270 311 H335" stroke="#ffb856"/>
+      <path d="M730 357 H665" stroke="#6fe0b0"/>
+      <path d="M335 357 H270" stroke="#6fe0b0" stroke-dasharray="6 7"/>
+      <path d="M665 311 H730" stroke="#ffb856" stroke-dasharray="6 7"/>
+      <path d="M399 486 V530" stroke="#f16067"/>
+      <path d="M600 486 V530" stroke="#abb8c6"/>
+    </g>
+    <circle cx="500" cy="242" r="5" fill="#abb8c6"/>
+    <text x="500" y="159" text-anchor="middle" font-size="14" fill="#f8a5a9">36 V nominal / 42 V max charged</text>
+    <text x="513" y="265" font-size="13" fill="#c9d2dc">Common GND</text>
+    <text x="478" y="440" font-size="15" text-anchor="end">D13 fault LED</text>
+    <circle cx="494" cy="435" r="6" fill="#6fe0b0"/>
+    <text x="500" y="558" text-anchor="middle" font-size="19" font-weight="700">Regulated 5 V supply</text>
+    <text x="500" y="579" text-anchor="middle" font-size="13" fill="#aebbc9">Separate or protected DC-DC converter</text>
+    <g font-size="14">
+      <path stroke="#b7c5d6" stroke-width="3" d="M44 618 H80"/>
+      <text x="90" y="623" fill="#c7d2df">Receive path / wiring concept</text>
+      <path stroke="#b7c5d6" stroke-width="3" stroke-dasharray="6 7" d="M448 618 H484"/>
+      <text x="494" y="623" fill="#c7d2df">TX: dummy bench only; leave disconnected on vehicle</text>
+      <rect x="40" y="642" width="920" height="38" rx="8" fill="#33271d" stroke="#a27e4c"/>
+      <text x="500" y="666" text-anchor="middle" font-size="14" fill="#ffd7a2">Verify connector pinout and UART voltages. Use level interfaces if needed. Not road-ready.</text>
+    </g>
+  </g>
+</svg>
